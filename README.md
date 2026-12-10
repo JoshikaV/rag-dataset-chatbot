@@ -95,19 +95,3 @@ The similarity threshold is a configurable safeguard, not a mathematical guarant
 Replace `data/college_faq.csv` with your own CSV while retaining at least the `question` and `answer` columns. Optional columns are `category` and `keywords`.
 
 After changing the dataset, restart the Streamlit app so the embeddings and FAISS index are rebuilt.
-
-## Screenshots for submission
-
-Capture:
-1. The chatbot landing page.
-2. A question answered using dataset information, with retrieved sources expanded.
-3. An out-of-dataset question showing the refusal response.
-
-## Deliverables checklist
-
-- [x] Source dataset
-- [x] Python source code
-- [x] requirements.txt
-- [x] README setup/run instructions
-- [ ] Screenshots of the running chatbot
-- [x] Test report with 10 executed test cases
